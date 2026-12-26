@@ -6,4 +6,5 @@
   <url><loc>https://pelho.com/legal</loc></url>
   <url><loc>https://pelho.com/cookies</loc></url>
   <url><loc>https://pelho.com/terms</loc></url>
+  <url><loc>https://pelho.com/bodas</loc><changefreq>monthly</changefreq><priority>0.8</priority></url>
 </urlset>
